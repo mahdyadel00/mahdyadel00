@@ -1,23 +1,30 @@
-# 💫 About Me:
-Hi, I'm Mahdy, a software Developer from Egypt, I focus on Backend develpment with php larave and restful api <br>!<br>
+# Mahdy Adel
 
+Full-stack developer in Egypt. I build HR and business systems end to end: the Laravel API and database on one side, the Android app in people's hands on the other.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mahdy-adel-1391471aa) 
+## What I work on
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mahdyadel00&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=mahdyadel00&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mahdyadel00&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**دوام (Dawam)** — an Android attendance app. Check-in and check-out with GPS, a monthly attendance and absence log with a shareable PDF report, leave requests, and check-ins queued while the phone is offline. It is not tied to one company: the employee signs in with their own account and the app talks to the HR API of whichever company that account belongs to.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mahdyadel00&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+**HR platforms** — API and admin for attendance, leave and staff management, one tenant per company.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+**Business systems** — ERP, clinics, e-commerce and event platforms.
 
----
-[![](https://visitcount.itsvg.in/api?id=mahdyadel00&icon=0&color=0)](https://visitcount.itsvg.in)
+## Stack
 
+PHP · Laravel · MySQL · REST APIs · Java (Android) · JavaScript · HTML/CSS · Linux
+
+## Selected projects
+
+| Project | What it is |
+| --- | --- |
+| [dawam](https://github.com/mahdyadel00/dawam) | Attendance app for Android, Arabic-first |
+| [laravel-save-media](https://github.com/mahdyadel00/laravel-save-media) | A Laravel package for saving and handling media with Intervention Image |
+| [My-Evnt](https://github.com/mahdyadel00/My-Evnt) | Event platform |
+| [Artica-Hr](https://github.com/mahdyadel00/Artica-Hr) | HR platform |
+| [Ibatch-ERP](https://github.com/mahdyadel00/Ibatch-ERP) | ERP |
+
+## Elsewhere
+
+- Website: https://myartica.com
+- LinkedIn: https://www.linkedin.com/in/mahdy-adel-1391471aa/
