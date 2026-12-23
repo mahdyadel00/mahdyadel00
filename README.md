@@ -1,10 +1,10 @@
 # Mahdy Adel
 
-Full-stack developer in Egypt. I build HR and business systems end to end: the Laravel API and database on one side, the Android app in people's hands on the other.
+Full-stack developer in Egypt. I build HR and business systems: the API, the database and the admin panel on the Laravel side, and the products that run on top of them.
 
 ## What I work on
 
-**دوام (Dawam)** — an Android attendance app. Check-in and check-out with GPS, a monthly attendance and absence log with a shareable PDF report, leave requests, and check-ins queued while the phone is offline. It is not tied to one company: the employee signs in with their own account and the app talks to the HR API of whichever company that account belongs to.
+**دوام (Dawam)** — an attendance app for employees: check-in and check-out with GPS, a monthly attendance and absence log with a shareable PDF report, leave requests, and check-ins queued while the phone is offline. It is not tied to one company: the employee signs in with their own account and the app talks to the HR API of whichever company that account belongs to.
 
 **HR platforms** — API and admin for attendance, leave and staff management, one tenant per company.
 
@@ -12,13 +12,13 @@ Full-stack developer in Egypt. I build HR and business systems end to end: the L
 
 ## Stack
 
-PHP · Laravel · MySQL · REST APIs · Java (Android) · JavaScript · HTML/CSS · Linux
+PHP · Laravel · MySQL · REST APIs · JavaScript · HTML/CSS · Linux
 
 ## Selected projects
 
 | Project | What it is |
 | --- | --- |
-| [dawam](https://github.com/mahdyadel00/dawam) | Attendance app for Android, Arabic-first |
+| [dawam](https://github.com/mahdyadel00/dawam) | Attendance app for employees, Arabic-first |
 | [laravel-save-media](https://github.com/mahdyadel00/laravel-save-media) | A Laravel package for saving and handling media with Intervention Image |
 | [My-Evnt](https://github.com/mahdyadel00/My-Evnt) | Event platform |
 | [Artica-Hr](https://github.com/mahdyadel00/Artica-Hr) | HR platform |
